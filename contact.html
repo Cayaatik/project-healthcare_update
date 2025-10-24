@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Romedic</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <span class="logo-text">Romedic</span>
+                </div>
+
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <a href="#services" class="nav-link">Services <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="#services">Services</a></li>
+                                <li><a href="#services">Service Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <a href="#pages" class="nav-link">Pages <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="contact.html">Contact</a></li>
+                                <li><a href="#doctors">Doctors</a></li>
+                                <li><a href="#faqs">FAQs</a></li>
+                                <li><a href="#news">Blog</a></li>
+                                <li><a href="#news">Single Post</a></li>
+                                <li><a href="#">Error 404</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link active">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                <label for="nav-toggle" class="nav-toggle-label">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </label>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contact Hero Banner -->
+    <section class="contact-hero">
+        <div class="contact-hero-container">
+            <div class="contact-hero-content">
+                <span class="contact-hero-tag">CONTACT US</span>
+                <h1 class="contact-hero-title">We're Here to Help You</h1>
+                <p class="contact-hero-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+                    tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Left Column: Contact Details -->
+                <div class="contact-info">
+                    <div class="contact-header">
+                        <span class="section-tag">GET IN TOUCH</span>
+                        <h2 class="section-title">Have Questions? Reach out to us</h2>
+                    </div>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-content">
+                                <span class="contact-label">Phone Number</span>
+                                <span class="contact-value">+123 456 789</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-content">
+                                <span class="contact-label">Email Address</span>
+                                <span class="contact-value">hello@romedic.com</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-content">
+                                <span class="contact-label">Address</span>
+                                <span class="contact-value">123 Medical Center Drive<br>Healthcare City, HC 12345</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Contact Form -->
+                <div class="contact-form-section">
+                    <div class="contact-form-container">
+                        <h3 class="form-title">Send a Message</h3>
+                        <form class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" placeholder="Full Name" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" placeholder="Your Email" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" placeholder="Phone Number" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" placeholder="Subject" required>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea placeholder="Message" rows="6" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Column 1: Branding, Description, and Key Contact Info -->
+                <div class="footer-section footer-branding">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <span class="logo-text">Romedic</span>
+                    </div>
+                    <p class="footer-description">Donec rhoncus sapien sed dui pulvinar, sed dignissim ex tempus,
+                        integer porttitor euismod dolor, ut tempor nisl ultrices ac. Donec consequat sapien est.</p>
+                    <div class="contact-info">
+                        <p>Need more help?</p>
+                        <span class="phone-number">+123 456 789</span>
+                    </div>
+                    <div class="email-support">
+                        <p>Email support</p>
+                        <span class="email-address">hello@romedic.com</span>
+                    </div>
+                </div>
+
+                <!-- Column 2: Services Links -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">General Health Checkups</a></li>
+                        <li><a href="#">Emergency & Urgent Care</a></li>
+                        <li><a href="#">Cardiology & Heart Health</a></li>
+                        <li><a href="#">Pediatrics & Family Medicine</a></li>
+                        <li><a href="#">Orthopedic & Physiotherapy</a></li>
+                        <li><a href="#">Diagnostic Imaging & Lab Tests</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Quick Links -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Socials Icons -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Socials</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p>Hospital & Medical Clinic Template Kit by FexCreation Studio</p>
+                </div>
+                <div class="footer-bottom-right">
+                    <p>Copyright © 2025. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

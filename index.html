@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romedic - Professional Medical Care</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <span class="logo-text">Romedic</span>
+                </div>
+
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="#home" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <a href="#services" class="nav-link">Services <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="#services">Services</a></li>
+                                <li><a href="#services">Service Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <a href="#pages" class="nav-link">Pages <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="contact.html">Contact</a></li>
+                                <li><a href="#doctors">Doctors</a></li>
+                                <li><a href="#faqs">FAQs</a></li>
+                                <li><a href="#news">Blog</a></li>
+                                <li><a href="#news">Single Post</a></li>
+                                <li><a href="#">Error 404</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                <label for="nav-toggle" class="nav-toggle-label">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </label>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Professional Medical Care for Your Optimal Health</h1>
+                <p class="hero-description">We are committed to providing top-quality healthcare with a team of
+                    highly
+                    skilled medical professionals and advanced medical technology.</p>
+                <div class="hero-buttons">
+                    <a href="contact.html" class="btn btn-primary">Book an Appointment</a>
+                    <a href="#services" class="btn btn-secondary">View Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section (combined layout) -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="xp-card">
+                    <div class="xp-number">15+</div>
+                    <div class="xp-text">Years of Experience</div>
+                    <p class="xp-description">We are committed to delivering world-class healthcare with compassion and
+                        precision.</p>
+                </div>
+
+                <div class="stats-right">
+                    <div class="stats-heading">
+                        <h2 class="community-title">Join a thriving health and wellness community</h2>
+                        <p class="community-trust">Over 1 million users trust Romedic for their medical needs.</p>
+                        <div class="avatar-cloud">
+                            <img src="WhatsApp Image 2025-10-04 at 9.43.53 AM.jpeg" alt="Member 1" class="avatar a1">
+                            <img src="WhatsApp Image 2025-10-04 at 9.43.53 AM (2).jpeg" alt="Member 2"
+                                class="avatar a2">
+                            <img src="WhatsApp Image 2025-10-04 at 9.43.53 AM (3).jpeg" alt="Member 3"
+                                class="avatar a3">
+                            <img src="WhatsApp Image 2025-10-04 at 9.43.53 AM (3) - Copy.jpeg" alt="Member 4"
+                                class="avatar a4">
+                            <img src="cousins.jpg" alt="Member 5" class="avatar a5">
+                        </div>
+                    </div>
+                    <div class="side-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">35+</div>
+                            <div class="stat-label">Medical Specialties</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Hospital Rooms</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">WHAT WE OFFER</span>
+                <h2 class="section-title">Comprehensive Medical Services for Every Stage of Life</h2>
+                <p class="section-description">We are committed to delivering world-class healthcare that is accessible,
+                    efficient, and patient-centered.</p>
+                <a href="#services" class="btn btn-primary">View More</a>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-header">
+                        <i class="fas fa-stethoscope"></i>
+                        <h3>General Health Checkups</h3>
+                    </div>
+                    <div class="service-image">
+                        <img src="cousins.jpg" alt="General Health Checkups Service">
+                    </div>
+                    <p class="service-description">Regular health assessments for early disease detection. Lorem ipsum
+                        dolor sit amet.</p>
+                    <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <i class="fas fa-ambulance"></i>
+                        <h3>Emergency & Urgent Care</h3>
+                    </div>
+                    <div class="service-image">
+                        <img src="Doctor-4.png" alt="Emergency & Urgent Care Service">
+                    </div>
+                    <p class="service-description">24/7 emergency medical care for critical situations. Lorem ipsum
+                        dolor sit amet.</p>
+                    <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <i class="fas fa-heart"></i>
+                        <h3>Cardiology & Heart Health</h3>
+                    </div>
+                    <div class="service-image">
+                        <img src="doctors-brothers.jpg" alt="Cardiology & Heart Health Service">
+                    </div>
+                    <p class="service-description">Specialized heart care and cardiovascular treatments. Lorem ipsum
+                        dolor sit amet.</p>
+                    <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Patients Trust Romedic -->
+    <section class="trust">
+        <div class="container">
+            <div class="trust-grid">
+                <!-- Left: Images + Stat Boxes -->
+                <div class="trust-left">
+                    <img src="doctors-brothers.jpg" alt="Hospital Lobby" class="lobby-img">
+                    <div class="badge-98">
+                        <div class="b98-number">98%</div>
+                        <div class="b98-text">Positive Feedback</div>
+                    </div>
+                    <img src="Doctor-4.png" alt="Medical Team" class="main-img">
+                    <div class="badge-support">
+                        <i class="fas fa-clock"></i>
+                        <div class="support-content">
+                            <div class="support-title">24/7 Support</div>
+                            <div class="support-sub">Curabitur cursus, erat eu</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Text + Checklist -->
+                <div class="trust-right">
+                    <span class="section-tag">WHY CHOOSE US</span>
+                    <h2 class="section-title">Why Patients Trust Romedic</h2>
+                    <p class="section-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+                        tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+
+                    <ul class="trust-list">
+                        <li><i class="fas fa-check"></i> Highly Experienced & Certified Doctors</li>
+                        <li><i class="fas fa-check"></i> State-of-the-Art Medical Facilities</li>
+                        <li><i class="fas fa-check"></i> Comprehensive & Personalized Treatment</li>
+                        <li><i class="fas fa-check"></i> Commitment to Safety, Quality, and Innovation</li>
+                        <li><i class="fas fa-check"></i> Multilingual, Patient-Friendly Staff</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container how-content">
+            <div class="section-header">
+                <span class="section-tag">HOW IT WORKS</span>
+                <h2 class="section-title">How It Works in 4 Easy Steps</h2>
+                <p class="section-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus,
+                    luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">Choose Your Service</h3>
+                    <p class="step-description">Browse our range of medical specialties</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">Book Your Appointment</h3>
+                    <p class="step-description">Pick a time that fits your schedule</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">Consult with Our Experts</h3>
+                    <p class="step-description">In-person or via telemedicine</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <h3 class="step-title">Get Personalized Treatment</h3>
+                    <p class="step-description">Receive care that fits your unique needs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="contact" class="appointment">
+        <div class="container">
+            <div class="appointment-content">
+                <div class="appointment-info">
+                    <div class="operating-hours">
+                        <h3>Operating Hours</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span class="day">Monday - Friday</span>
+                                <span class="time">9AM - 10PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="day">Saturday</span>
+                                <span class="time">9AM - 10PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="day">Sunday</span>
+                                <span class="time">10AM - 4PM</span>
+                            </div>
+                        </div>
+                        <div class="contact-info">
+                            <i class="fas fa-phone"></i>
+                            <span>+123 456 789 00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="appointment-form-section">
+                    <div class="form-header">
+                        <span class="form-tag">BOOK AN APPOINTMENT</span>
+                        <h2 class="form-title">Easy, Fast, and Hassle-Free Medical Appointments</h2>
+                    </div>
+
+                    <form class="appointment-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Full name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="date" placeholder="Select Date" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Services</option>
+                                <option value="general">General Health Checkup</option>
+                                <option value="emergency">Emergency Care</option>
+                                <option value="cardiology">Cardiology</option>
+                                <option value="pediatrics">Pediatrics</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea placeholder="Message" rows="4"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Make Appointment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">OUR MEDICAL EXPERTS</span>
+                <h2 class="section-title">Your Health in the Hands of Trusted Experts</h2>
+            </div>
+
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="Doctor-4.png" alt="Dr. James Whitman - Pediatric Specialist">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Dr. James Whitman</h3>
+                        <p class="doctor-specialty">Pediatric Specialist</p>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="doctors-brothers.jpg" alt="Dr. Laura Bennett - Cardiologist">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Dr. Laura Bennett</h3>
+                        <p class="doctor-specialty">Cardiologist</p>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="Doctor-4.png" alt="Dr. Michael Anderson - Physiotherapy Consultant">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Dr. Michael Anderson</h3>
+                        <p class="doctor-specialty">Physiotherapy Consultant</p>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="doctors-brothers.jpg" alt="Dr. William Hayes - OB-GYN Specialist">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Dr. William Hayes</h3>
+                        <p class="doctor-specialty">OB-GYN Specialist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">WHAT OUR PATIENTS SAY</span>
+                <h2 class="section-title">Patient Experiences That Speak for Themselves</h2>
+            </div>
+            <div class="new-testimonials-grid">
+                <!-- Card 1 -->
+                <div class="new-testimonial-card">
+                    <div class="testi-avatar">
+                        <img src="WhatsApp Image 2025-10-04 at 9.43.53 AM.jpeg" alt="Patient 1" />
+                    </div>
+                    <div class="testi-quote">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <div class="testi-content">
+                        <div class="testi-title">Testimonial #1</div>
+                        <div class="testi-designation">Designation</div>
+                        <div class="testi-text">Vivamus vel lacus vitae ante porta commodo nec in est. Vivamus mattis
+                            sollicitudin tincidunt. Aenean ac iaculis. Set condimentum augue lacinia ut.</div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="new-testimonial-card">
+                    <div class="testi-avatar">
+                        <img src="WhatsApp Image 2025-10-04 at 9.43.53 AM (2).jpeg" alt="Patient 2" />
+                    </div>
+                    <div class="testi-quote">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <div class="testi-content">
+                        <div class="testi-title">Testimonial #2</div>
+                        <div class="testi-designation">Designation</div>
+                        <div class="testi-text">Suspendisse blandit nisi venenatis lacus ultricies, non ultrices nibh
+                            dapibus. Aenean non semper urna, sollicitudin scelerisque dolor. Maecenas quam ex.</div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="new-testimonial-card">
+                    <div class="testi-avatar">
+                        <img src="WhatsApp Image 2025-10-04 at 9.43.53 AM (3).jpeg" alt="Patient 3" />
+                    </div>
+                    <div class="testi-quote">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <div class="testi-content">
+                        <div class="testi-title">Testimonial #3</div>
+                        <div class="testi-designation">Designation</div>
+                        <div class="testi-text">Phasellus eget commodo diam. Maecenas gravida metus tristique dolor
+                            dignissim posuere. Duis in risus et neque auctor pellentesque set dum.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="cta-container">
+            <div class="cta-left" aria-hidden="true"></div>
+            <div class="cta-right">
+                <span class="section-tag">TAKE ACTION</span>
+                <h2 class="cta-title">Ready to Take the First Step in Your Health Journey?</h2>
+                <p class="cta-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                    ullamcorper mattis, pulvinar dapibus leo.</p>
+                <a href="#contact" class="btn btn-light">Book Appointment</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news">
+        <div class="container">
+            <div class="news-layout">
+                <!-- Left Block: Text Content -->
+                <div class="news-header">
+                    <span class="section-tag">HEALTH TIPS & ARTICLES</span>
+                    <h2 class="section-title">Latest News from Romedic</h2>
+                    <p class="section-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+                        tellus,
+                        luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                </div>
+
+                <!-- Right Block: Article Cards -->
+                <div class="news-grid">
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="female-doctor-smiling-during-an-online-consultatio-2025-03-25-18-23-37-ZDT2YKN-1024x683.jpg"
+                                alt="Telemedicine Consultation">
+                        </div>
+                        <div class="news-content">
+                            <h3 class="news-title">How to Prepare for Your First Telemedicine Consultation</h3>
+                            <div class="news-meta">
+                                <i class="fas fa-calendar"></i>
+                                <span>June 20, 2025</span>
+                            </div>
+                            <p class="news-excerpt">Aenean ornare pretium sagittis. Cras pretium mauris nisi, eget
+                                sagittis...</p>
+                            <a href="#" class="news-link">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="sitting-and-smiling-doctor-with-little-baby-is-wo-2025-03-18-21-04-12-YZR9FJZ-1024x683.jpg"
+                                alt="Pediatric Health">
+                        </div>
+                        <div class="news-content">
+                            <h3 class="news-title">Pediatric Health Checklist: What Every Parent Should Know</h3>
+                            <div class="news-meta">
+                                <i class="fas fa-calendar"></i>
+                                <span>June 20, 2025</span>
+                            </div>
+                            <p class="news-excerpt">Aenean ornare pretium sagittis. Cras pretium mauris nisi, eget
+                                sagittis...</p>
+                            <a href="#" class="news-link">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Column 1: Branding, Description, and Key Contact Info -->
+                <div class="footer-section footer-branding">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <span class="logo-text">Romedic</span>
+                    </div>
+                    <p class="footer-description">Donec rhoncus sapien sed dui pulvinar, sed dignissim ex tempus,
+                        integer porttitor euismod dolor, ut tempor nisl ultrices ac. Donec consequat sapien est.</p>
+                    <div class="contact-info">
+                        <p>Need more help?</p>
+                        <span class="phone-number">+123 456 789</span>
+                    </div>
+                    <div class="email-support">
+                        <p>Email support</p>
+                        <span class="email-address">hello@romedic.com</span>
+                    </div>
+                </div>
+
+                <!-- Column 2: Services Links -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">General Health Checkups</a></li>
+                        <li><a href="#">Emergency & Urgent Care</a></li>
+                        <li><a href="#">Cardiology & Heart Health</a></li>
+                        <li><a href="#">Pediatrics & Family Medicine</a></li>
+                        <li><a href="#">Orthopedic & Physiotherapy</a></li>
+                        <li><a href="#">Diagnostic Imaging & Lab Tests</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Quick Links -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#contact">Appointment</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Socials Icons -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Socials</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p>Hospital & Medical Clinic Template Kit by FexCreation Studio</p>
+                </div>
+                <div class="footer-bottom-right">
+                    <p>Copyright © 2025. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
